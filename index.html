@@ -33,7 +33,7 @@ code{background:var(--card);padding:1px 5px;border-radius:4px;font-size:.9em}
 
 <p>This Privacy Policy explains how the MONEY mobile application (“MONEY”, “the app”, “we”, “us”) collects, uses, stores and shares your information. MONEY is a personal finance tracker that helps you record income and expenses, organise them into categories, set budgets and view your balance. By using the app you agree to the practices described here.</p>
 
-<div class="box"><strong>In short:</strong> MONEY collects your phone number (to sign you in), the financial entries you type in yourself, and an optional profile photo. If you subscribe to MONEY Premium, payments are processed by Razorpay and your sign-in, data and files are stored with Google Firebase. We do not sell your data, show ads, read your SMS or bank accounts, store your card, UPI or bank details, or use your data to train AI.</div>
+<div class="box"><strong>In short:</strong> MONEY collects your phone number (to sign you in), the financial entries you type in yourself, and, only if you choose, an email address and a profile photo. If you subscribe to MONEY Premium, payments are processed by Razorpay and your sign-in, data and files are stored with Google Firebase. We do not sell your data, show ads, read your SMS or bank accounts, store your card, UPI or bank details, or use your data to train AI.</div>
 
 <h2>1. Information we collect</h2>
 <div class="table-wrap">
@@ -42,11 +42,12 @@ code{background:var(--card);padding:1px 5px;border-radius:4px;font-size:.9em}
 <tr><td><strong>Phone number</strong></td><td>To create your account and sign you in with a one-time password (OTP).</td><td>You enter it at sign-in.</td></tr>
 <tr><td><strong>Financial entries</strong> – transactions (amount, type, category, date, notes), custom categories and budgets</td><td>To provide the core features: tracking, calendar view, categories, budgets and balance.</td><td>You enter them manually. The app does not read bank, UPI, card or SMS data.</td></tr>
 <tr><td><strong>Subscription and payment records</strong> – subscription ID, plan, amount and currency, status (for example trial, active, cancelled), billing and renewal dates, and the result of your latest payment (success or failure reason)</td><td>To activate, renew, cancel and show your MONEY Premium subscription, and to keep payment and tax records.</td><td>Created when you subscribe; updated automatically from Razorpay (see section 4).</td></tr>
+<tr><td><strong>Email address</strong> (optional)</td><td>To contact you about your account, subscription or support requests, and to send you important notices such as payment or policy updates. You can use MONEY without providing it.</td><td>You enter it voluntarily in the app, or at Razorpay checkout if you subscribe.</td></tr>
 <tr><td><strong>Profile photo</strong> (optional)</td><td>To show your picture in your profile.</td><td>You choose a photo from your device. Only the image you select is accessed.</td></tr>
 <tr><td><strong>Basic technical and security data</strong> – such as device and app diagnostics and IP address processed by our service providers</td><td>To deliver OTP messages, prevent abuse and keep the service secure.</td><td>Automatically, by our service providers (see section 5).</td></tr>
 </table>
 </div>
-<p>We do <strong>not</strong> collect your precise or approximate location, contacts, call logs, SMS messages, microphone or camera data (the camera is not used; the photo is picked from your gallery), advertising ID, or health data. We also do <strong>not</strong> receive or store your card number, CVV, UPI ID, net-banking credentials or bank account details: these are entered only on Razorpay’s secure checkout (see section 4). We do not require you to provide your name or email address to use the app.</p>
+<p>We do <strong>not</strong> collect your precise or approximate location, contacts, call logs, SMS messages, microphone or camera data (the camera is not used; the photo is picked from your gallery), advertising ID, or health data. We also do <strong>not</strong> receive or store your card number, CVV, UPI ID, net-banking credentials or bank account details: these are entered only on Razorpay’s secure checkout (see section 4). Providing an email address is optional, and we do not require your name or email address to create an account or use the app’s features.</p>
 
 <h2>2. How we use your information</h2>
 <ul>
@@ -54,6 +55,7 @@ code{background:var(--card);padding:1px 5px;border-radius:4px;font-size:.9em}
 <li>To store, sync and display your transactions, categories, budgets and profile photo.</li>
 <li>To calculate totals such as income, expenses and current balance.</li>
 <li>To set up, renew, cancel and display your MONEY Premium subscription and unlock its features.</li>
+<li>If you provide an email address, to respond to your support requests and send you account, subscription and policy notices. We do not use it for advertising or sell it.</li>
 <li>To maintain, troubleshoot and improve the app, and to respond to your support requests.</li>
 <li>To comply with legal obligations and protect against fraud or misuse.</li>
 </ul>
@@ -63,7 +65,7 @@ code{background:var(--card);padding:1px 5px;border-radius:4px;font-size:.9em}
 <p>MONEY is an online app. Your account and data are stored in the cloud with Google Firebase, a service provided by Google LLC, and are linked to your account ID so that they are available whenever you sign in. We use these Firebase services:</p>
 <ul>
 <li><strong>Firebase Authentication</strong> – phone-number sign-in with OTP. Google and the telecom/SMS carriers it uses process your phone number to send and verify the code.</li>
-<li><strong>Cloud Firestore</strong> – stores your transactions, categories, budgets, profile details and subscription status, under your own user area (<code>users/{your account ID}</code>). Amounts are stored as whole numbers in paise.</li>
+<li><strong>Cloud Firestore</strong> – stores your transactions, categories, budgets, profile details (including your email address, if you provide one) and subscription status, under your own user area (<code>users/{your account ID}</code>). Amounts are stored as whole numbers in paise.</li>
 <li><strong>Firebase Storage</strong> – stores your optional profile photo.</li>
 <li><strong>Cloud Functions for Firebase</strong> – our secure server code that creates, cancels and updates your subscription with Razorpay. It runs in Google Cloud, holds our payment-provider keys as protected secrets (never inside the app), and logs operational events such as errors and request metadata for security and debugging.</li>
 <li><strong>Firebase Hosting</strong> – serves this privacy policy page.</li>
@@ -99,6 +101,7 @@ code{background:var(--card);padding:1px 5px;border-radius:4px;font-size:.9em}
 <ul>
 <li><strong>Access and correction:</strong> you can view and edit your transactions, categories, budgets and profile inside the app.</li>
 <li><strong>Profile photo:</strong> you can add, change or remove it at any time from the Profile screen.</li>
+<li><strong>Email address:</strong> providing it is entirely optional. If you have provided one, you can ask us at any time to correct or remove it, and you can opt out of non-essential emails.</li>
 <li><strong>Deletion:</strong> you can ask us to delete your account and all associated data by emailing us at the address in section 14 from the contact you used to sign up, or by providing the phone number linked to the account. We will act on verified requests within a reasonable time, generally within 30 days.</li>
 <li><strong>Permissions:</strong> you can revoke photo/media access at any time in your device settings; the rest of the app will keep working.</li>
 </ul>
@@ -112,7 +115,7 @@ code{background:var(--card);padding:1px 5px;border-radius:4px;font-size:.9em}
 <p><strong>Legal bases for processing:</strong></p>
 <ul>
 <li><strong>Performing our contract with you</strong> – your phone number, financial entries and subscription details, so we can provide your account, the app’s features and your Premium subscription.</li>
-<li><strong>Consent</strong> – your optional profile photo and any media access you grant. You can withdraw consent at any time by removing the photo or revoking the permission.</li>
+<li><strong>Consent</strong> – your optional email address, your optional profile photo and any media access you grant. You can withdraw consent at any time by asking us to remove your email, removing the photo or revoking the permission.</li>
 <li><strong>Legitimate interests</strong> – keeping the service secure and preventing fraud and abuse, in ways that do not override your rights.</li>
 <li><strong>Legal obligation</strong> – where the law requires us to keep or disclose information, for example tax and accounting records of payments.</li>
 </ul>
